@@ -1,0 +1,24 @@
+# Xcode / build
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+xcuserdata/
+*.xcuserstate
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Tooling / local agent config (not for the public repo)
+.claude/
+.playwright-mcp/
+
+# Secrets / signing material
+*.p8
+*.p12
+*.mobileprovision
+.env
+.env.*

@@ -1,0 +1,353 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		400AB8B25336347364941AAD /* WiFiSpeedApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11842602BED9137E5F1C6A8 /* WiFiSpeedApp.swift */; };
+		4FD3F008A3F138ECBC4D1016 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89CEB3E32B9C3801957FAABB /* AboutView.swift */; };
+		50032A1A8F746598D5CD233D /* HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A59AD8502B610BF73548585B /* HistoryStore.swift */; };
+		5D98FB7474EC5342C4585FB7 /* FeedbackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21BA3C802DF458C2D206E8DE /* FeedbackView.swift */; };
+		7911A5F1A63FDBD20E8E4D03 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADABDA623F7D33173CC5B0B7 /* NetworkMonitor.swift */; };
+		8ACF732E107EFF3C2EDF25D2 /* SpeedTester.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF9B7882F837832C070BED77 /* SpeedTester.swift */; };
+		9D2021C593CBFB2002DDD25D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670FF3818AC0DA4495F89495 /* ContentView.swift */; };
+		A253310D867806E2FC6FF896 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 90DCBDE29F1A3DC579A640B9 /* Assets.xcassets */; };
+		A941D316B0212CC5F4FC88A2 /* SpeedGauge.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB8DC5506F25ED8CA61B7D27 /* SpeedGauge.swift */; };
+		CDB2972BF2A83841E0781AE5 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A924DC7BFE10A60D90C8EA3 /* HistoryView.swift */; };
+		E947844692C9E8B5ED4137B1 /* SpeedTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A619DD6BF145799811F3480A /* SpeedTestView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		21BA3C802DF458C2D206E8DE /* FeedbackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackView.swift; sourceTree = "<group>"; };
+		670FF3818AC0DA4495F89495 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6A924DC7BFE10A60D90C8EA3 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		7B1CEECEEA08BCFE2F5F7BAE /* WiFiSpeed.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WiFiSpeed.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		89CEB3E32B9C3801957FAABB /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		90DCBDE29F1A3DC579A640B9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A59AD8502B610BF73548585B /* HistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryStore.swift; sourceTree = "<group>"; };
+		A619DD6BF145799811F3480A /* SpeedTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedTestView.swift; sourceTree = "<group>"; };
+		ADABDA623F7D33173CC5B0B7 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		DB8DC5506F25ED8CA61B7D27 /* SpeedGauge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedGauge.swift; sourceTree = "<group>"; };
+		EF9B7882F837832C070BED77 /* SpeedTester.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedTester.swift; sourceTree = "<group>"; };
+		F11842602BED9137E5F1C6A8 /* WiFiSpeedApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiSpeedApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		818135E9B2DE956ED5E54823 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7B1CEECEEA08BCFE2F5F7BAE /* WiFiSpeed.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BFC743FF69668CAB252CF4D4 = {
+			isa = PBXGroup;
+			children = (
+				CE70DE57AE10FA5E5F5FAB4E /* WiFiSpeed */,
+				818135E9B2DE956ED5E54823 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CE70DE57AE10FA5E5F5FAB4E /* WiFiSpeed */ = {
+			isa = PBXGroup;
+			children = (
+				89CEB3E32B9C3801957FAABB /* AboutView.swift */,
+				90DCBDE29F1A3DC579A640B9 /* Assets.xcassets */,
+				670FF3818AC0DA4495F89495 /* ContentView.swift */,
+				21BA3C802DF458C2D206E8DE /* FeedbackView.swift */,
+				A59AD8502B610BF73548585B /* HistoryStore.swift */,
+				6A924DC7BFE10A60D90C8EA3 /* HistoryView.swift */,
+				ADABDA623F7D33173CC5B0B7 /* NetworkMonitor.swift */,
+				DB8DC5506F25ED8CA61B7D27 /* SpeedGauge.swift */,
+				EF9B7882F837832C070BED77 /* SpeedTester.swift */,
+				A619DD6BF145799811F3480A /* SpeedTestView.swift */,
+				F11842602BED9137E5F1C6A8 /* WiFiSpeedApp.swift */,
+			);
+			path = WiFiSpeed;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FF0B4DB488A12017A79255A8 /* WiFiSpeed */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B3D28395DDDD56D02312F1FD /* Build configuration list for PBXNativeTarget "WiFiSpeed" */;
+			buildPhases = (
+				65078B058333B6A4DBBAF7E2 /* Sources */,
+				CC7962D0E354A55BBA040464 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WiFiSpeed;
+			packageProductDependencies = (
+			);
+			productName = WiFiSpeed;
+			productReference = 7B1CEECEEA08BCFE2F5F7BAE /* WiFiSpeed.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8846A7E93A5E34EE660F6A6E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					FF0B4DB488A12017A79255A8 = {
+						DevelopmentTeam = GU9WTSTX9M;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 96745CB9708E25525C6178CC /* Build configuration list for PBXProject "WiFiSpeed" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BFC743FF69668CAB252CF4D4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 818135E9B2DE956ED5E54823 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FF0B4DB488A12017A79255A8 /* WiFiSpeed */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CC7962D0E354A55BBA040464 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A253310D867806E2FC6FF896 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		65078B058333B6A4DBBAF7E2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4FD3F008A3F138ECBC4D1016 /* AboutView.swift in Sources */,
+				9D2021C593CBFB2002DDD25D /* ContentView.swift in Sources */,
+				5D98FB7474EC5342C4585FB7 /* FeedbackView.swift in Sources */,
+				50032A1A8F746598D5CD233D /* HistoryStore.swift in Sources */,
+				CDB2972BF2A83841E0781AE5 /* HistoryView.swift in Sources */,
+				7911A5F1A63FDBD20E8E4D03 /* NetworkMonitor.swift in Sources */,
+				A941D316B0212CC5F4FC88A2 /* SpeedGauge.swift in Sources */,
+				E947844692C9E8B5ED4137B1 /* SpeedTestView.swift in Sources */,
+				8ACF732E107EFF3C2EDF25D2 /* SpeedTester.swift in Sources */,
+				400AB8B25336347364941AAD /* WiFiSpeedApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		47196C36165A53B37906F99D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "WiFi Speed";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tertiaryinfotech.wifispeed;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		545825FC75E88A3CE7B2BDCA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = GU9WTSTX9M;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		77B77656F6347B71328B0484 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = GU9WTSTX9M;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		94041CAF213525E3754522E0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "WiFi Speed";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tertiaryinfotech.wifispeed;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		96745CB9708E25525C6178CC /* Build configuration list for PBXProject "WiFiSpeed" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				77B77656F6347B71328B0484 /* Debug */,
+				545825FC75E88A3CE7B2BDCA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B3D28395DDDD56D02312F1FD /* Build configuration list for PBXNativeTarget "WiFiSpeed" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47196C36165A53B37906F99D /* Debug */,
+				94041CAF213525E3754522E0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8846A7E93A5E34EE660F6A6E /* Project object */;
+}
